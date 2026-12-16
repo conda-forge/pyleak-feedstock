@@ -1,13 +1,13 @@
 {% set name = "pyleak" %}
-{% set version = "0.2.0" %}
+{% set version = "0.3.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/pyleak-{{ version }}.tar.gz
-  sha256: a0e8b94d66963358fdb370bade4caac0ce922f173dd89c853e26870b1f7ef520
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pyleak-{{ version }}.tar.gz
+  sha256: 3a58f519939d3fa1bd95741a2347455c0e0b36523f28ba68736585800818c96d
 
 build:
   noarch: python
